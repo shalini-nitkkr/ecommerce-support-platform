@@ -150,9 +150,6 @@ Frontend: `cd frontend && npm run build` type-checks and builds.
 
 Rohan has a pending ₹9,500 escalation ready for the support console.
 
-## Screenshots
-
-Screenshots are not included in this repository (the project was built and verified headlessly). After `docker compose up`, capture the customer dashboard, chat, refund page and support console and place them under `docs/screenshots/`.
 
 ## Known limitations
 
